@@ -1,0 +1,14 @@
+{
+  "name": "modue-fader-label",
+  "version": "0.1.0",
+  "displayName": "Fader Label",
+  "description": "Custom 2 x 1 text labels for identifying faders and other controls.",
+  "keywords": ["fader", "label", "display", "text"],
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "icon": "assets/icon.png",
+  "files": ["dist", "assets"],
+  "license": "MIT",
+  "scripts": {"test": "node --test tests/label.test.js"},
+  "modue": {"sdk": "2.0", "permissions": []}
+}
